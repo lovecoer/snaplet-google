@@ -1,0 +1,6 @@
+{
+  "name": "Snaplet!",
+  "description": "A mobile-first vintage photobooth crafted for iPhone Safari and mobile browsers — capture timed photo strips, apply analog film filters, decorate scrapbooks, and export Instagram Stories.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
